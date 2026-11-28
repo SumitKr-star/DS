@@ -39,7 +39,7 @@ int main()
     temp = fourth ;
 
 
-    while ( temp != NULL). // print all values of nodes
+    while ( temp != NULL) // print all values of nodes
     {
         cout<< temp->data<< endl;
         temp = temp-> next;
